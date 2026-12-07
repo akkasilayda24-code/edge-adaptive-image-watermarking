@@ -40,8 +40,9 @@ edge-adaptive-image-watermarking/
 
 3. **Run watermarking and Phase 1 experiments:**
    ```bash
-   python filigran.py
-   python deney_h1.py
+   python deney_h1.py --klasor resimlerim --mesaj IA24
+   python deney_h1.py --klasor resimlerim --mesaj SGIPROJE
+   
    ```
 
 ## Evaluation Metrics
