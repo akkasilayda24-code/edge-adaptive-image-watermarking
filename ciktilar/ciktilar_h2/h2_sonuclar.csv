@@ -1,0 +1,73 @@
+hedef_psnr,yontem,saldiri,ort_ber,n
+40.0,sabit,yok,0.0,30
+40.0,sabit,JPEG q=70,0.0,30
+40.0,sabit,JPEG q=50,0.0,30
+40.0,sabit,JPEG q=30,0.014583333333333334,30
+40.0,sabit,Gauss s=3,0.0,30
+40.0,sabit,Gauss s=6,0.0,30
+40.0,sobel,yok,0.0,30
+40.0,sobel,JPEG q=70,0.0,30
+40.0,sobel,JPEG q=50,0.0,30
+40.0,sobel,JPEG q=30,0.0020833333333333333,30
+40.0,sobel,Gauss s=3,0.0,30
+40.0,sobel,Gauss s=6,0.0,30
+40.0,canny,yok,0.0,30
+40.0,canny,JPEG q=70,0.0,30
+40.0,canny,JPEG q=50,0.0,30
+40.0,canny,JPEG q=30,0.0020833333333333333,30
+40.0,canny,Gauss s=3,0.0,30
+40.0,canny,Gauss s=6,0.0,30
+44.0,sabit,yok,0.0,30
+44.0,sabit,JPEG q=70,0.022916666666666665,30
+44.0,sabit,JPEG q=50,0.005208333333333333,30
+44.0,sabit,JPEG q=30,0.04583333333333333,30
+44.0,sabit,Gauss s=3,0.0,30
+44.0,sabit,Gauss s=6,0.0,30
+44.0,sobel,yok,0.0,30
+44.0,sobel,JPEG q=70,0.008333333333333333,30
+44.0,sobel,JPEG q=50,0.0,30
+44.0,sobel,JPEG q=30,0.019791666666666666,30
+44.0,sobel,Gauss s=3,0.0,30
+44.0,sobel,Gauss s=6,0.0,30
+44.0,canny,yok,0.0,30
+44.0,canny,JPEG q=70,0.010416666666666666,30
+44.0,canny,JPEG q=50,0.0,30
+44.0,canny,JPEG q=30,0.01875,30
+44.0,canny,Gauss s=3,0.0,30
+44.0,canny,Gauss s=6,0.0,30
+46.0,sabit,yok,0.0,30
+46.0,sabit,JPEG q=70,0.022916666666666665,30
+46.0,sabit,JPEG q=50,0.00625,30
+46.0,sabit,JPEG q=30,0.053125,30
+46.0,sabit,Gauss s=3,0.0,30
+46.0,sabit,Gauss s=6,0.0,30
+46.0,sobel,yok,0.0,30
+46.0,sobel,JPEG q=70,0.022916666666666665,30
+46.0,sobel,JPEG q=50,0.0010416666666666667,30
+46.0,sobel,JPEG q=30,0.034375,30
+46.0,sobel,Gauss s=3,0.0,30
+46.0,sobel,Gauss s=6,0.0,30
+46.0,canny,yok,0.0,30
+46.0,canny,JPEG q=70,0.021875,30
+46.0,canny,JPEG q=50,0.0010416666666666667,30
+46.0,canny,JPEG q=30,0.03229166666666667,30
+46.0,canny,Gauss s=3,0.0,30
+46.0,canny,Gauss s=6,0.0,30
+48.0,sabit,yok,0.0,30
+48.0,sabit,JPEG q=70,0.06354166666666666,30
+48.0,sabit,JPEG q=50,0.04375,30
+48.0,sabit,JPEG q=30,0.10416666666666667,30
+48.0,sabit,Gauss s=3,0.0,30
+48.0,sabit,Gauss s=6,0.0,30
+48.0,sobel,yok,0.0,30
+48.0,sobel,JPEG q=70,0.040625,30
+48.0,sobel,JPEG q=50,0.008333333333333333,30
+48.0,sobel,JPEG q=30,0.05625,30
+48.0,sobel,Gauss s=3,0.0,30
+48.0,sobel,Gauss s=6,0.0,30
+48.0,canny,yok,0.0,30
+48.0,canny,JPEG q=70,0.03958333333333333,30
+48.0,canny,JPEG q=50,0.007291666666666667,30
+48.0,canny,JPEG q=30,0.05520833333333333,30
+48.0,canny,Gauss s=3,0.0,30
+48.0,canny,Gauss s=6,0.0,30
